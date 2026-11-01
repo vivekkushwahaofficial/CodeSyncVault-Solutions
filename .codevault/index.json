@@ -968,6 +968,32 @@
         ]
       },
       "solvedAt": "2026-10-28T19:17:46.462Z"
+    },
+    {
+      "path": "LeetCode/Java/medium/Integer-to-Roman/Solution.java",
+      "metadata": {
+        "platform": "LeetCode",
+        "title": "Integer to Roman",
+        "slug": "integer-to-roman",
+        "difficulty": "medium",
+        "language": "Java",
+        "url": "https://leetcode.com/problems/integer-to-roman/submissions/2187291643/",
+        "tags": [
+          "Hash Table",
+          "Math",
+          "String",
+          "Hash Map"
+        ],
+        "solvedAt": "2026-11-01T20:25:32.281Z",
+        "patterns": [
+          "Hash Map"
+        ],
+        "topics": [
+          "Math"
+        ],
+        "spaceComplexity": "O(n)"
+      },
+      "solvedAt": "2026-11-01T20:25:32.281Z"
     }
   ]
 }

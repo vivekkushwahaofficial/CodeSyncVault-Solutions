@@ -1,6 +1,6 @@
 # Hash Map
 
-> 9 problems classified under this pattern.
+> 10 problems classified under this pattern.
 
 [← Back to README](../README.md) · [All Problems](../docs/AllProblems.md)
 
@@ -17,6 +17,7 @@
 | Ransom Note | Easy | Hash Table, String, Counting, Hash Map | Java | LeetCode | [View Solution](../LeetCode/Java/easy/Ransom-Note/README.md) |
 | Maximum Number of Balloons | Easy | Hash Table, String, Counting, Hash Map, Greedy, Math | Java | LeetCode | [View Solution](../LeetCode/Java/easy/Maximum-Number-of-Balloons/README.md) |
 | Longest Palindrome | Easy | Hash Table, String, Greedy, Hash Map | Java | LeetCode | [View Solution](../LeetCode/Java/easy/Longest-Palindrome/README.md) |
+| Integer to Roman | Medium | Hash Table, Math, String, Hash Map | Java | LeetCode | [View Solution](../LeetCode/Java/medium/Integer-to-Roman/README.md) |
 
 ---
 

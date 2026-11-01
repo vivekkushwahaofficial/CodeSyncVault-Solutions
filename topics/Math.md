@@ -1,6 +1,6 @@
 # Math
 
-> 13 problems classified under this topic.
+> 14 problems classified under this topic.
 
 [← Back to README](../README.md) · [All Problems](../docs/AllProblems.md)
 
@@ -21,6 +21,7 @@
 | Binary Tree Preorder Traversal | Easy | Stack, Tree, Depth-First Search, Binary Tree, DFS, Linked List, Math | Java | LeetCode | [View Solution](../LeetCode/Java/easy/Binary-Tree-Preorder-Traversal/README.md) |
 | Swap Nodes in Pairs | Medium | Linked List, Recursion, Math | Java | LeetCode | [View Solution](../LeetCode/Java/medium/Swap-Nodes-in-Pairs/README.md) |
 | Maximum Depth of Binary Tree | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree, BFS, DFS, Linked List, Math | Java | LeetCode | [View Solution](../LeetCode/Java/easy/Maximum-Depth-of-Binary-Tree/README.md) |
+| Integer to Roman | Medium | Hash Table, Math, String, Hash Map | Java | LeetCode | [View Solution](../LeetCode/Java/medium/Integer-to-Roman/README.md) |
 
 ---
 

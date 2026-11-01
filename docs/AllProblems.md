@@ -1,6 +1,6 @@
 # 📚 All Coding Problems
 
-> **43** problems solved across all supported platforms.
+> **44** problems solved across all supported platforms.
 
 [⬅ Back to Portfolio README](../README.md)
 
@@ -31,6 +31,7 @@
 | Find Smallest Letter Greater Than Target | Easy | Binary Search | Java | LeetCode | [View Solution](../LeetCode/Java/easy/Find-Smallest-Letter-Greater-Than-Target/README.md) |
 | First Unique Character in a String | Easy | Hash Table, String, Queue, Counting, Hash Map | Java | LeetCode | [View Solution](../LeetCode/Java/easy/First-Unique-Character-in-a-String/README.md) |
 | Fizz Buzz | Easy | Math, String, Simulation, Array | Java | LeetCode | [View Solution](../LeetCode/Java/easy/Fizz-Buzz/README.md) |
+| Integer to Roman | Medium | Hash Table, Math, String, Hash Map | Java | LeetCode | [View Solution](../LeetCode/Java/medium/Integer-to-Roman/README.md) |
 | Longest Common Prefix | Easy | Array, String, Trie | Java | LeetCode | [View Solution](../LeetCode/Java/easy/Longest-Common-Prefix/README.md) |
 | Longest Palindrome | Easy | Hash Table, String, Greedy, Hash Map | Java | LeetCode | [View Solution](../LeetCode/Java/easy/Longest-Palindrome/README.md) |
 | Maximum Depth of Binary Tree | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree, BFS, DFS, Linked List, Math | Java | LeetCode | [View Solution](../LeetCode/Java/easy/Maximum-Depth-of-Binary-Tree/README.md) |

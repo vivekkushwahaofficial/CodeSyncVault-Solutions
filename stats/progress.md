@@ -10,26 +10,26 @@
 
 | Metric | Count | Percentage |
 | --- | ---: | ---: |
-| 🏆 Total Solved | 43 | 100% |
+| 🏆 Total Solved | 44 | 100% |
 | 🔵 Basic | 1 | 2% |
-| 🟢 Easy | 34 | 79% |
-| 🟠 Medium | 8 | 19% |
+| 🟢 Easy | 34 | 77% |
+| 🟠 Medium | 9 | 20% |
 | 🔴 Hard | 0 | 0% |
 
 ## 🎯 Difficulty Distribution
 
 | Difficulty | Progress | Solved |
 | --- | --- | ---: |
-| 🔵 Basic | ░░░░░░░░░░░░░░░░░░░░ 2% | 1/43 |
-| 🟢 Easy | ████████████████░░░░ 79% | 34/43 |
-| 🟠 Medium | ████░░░░░░░░░░░░░░░░ 19% | 8/43 |
-| 🔴 Hard | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/43 |
+| 🔵 Basic | ░░░░░░░░░░░░░░░░░░░░ 2% | 1/44 |
+| 🟢 Easy | ███████████████░░░░░ 77% | 34/44 |
+| 🟠 Medium | ████░░░░░░░░░░░░░░░░ 20% | 9/44 |
+| 🔴 Hard | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/44 |
 
 ## 🌐 Platform Distribution
 
 | Platform | Problems |
 | --- | ---: |
-| LeetCode | 31 |
+| LeetCode | 32 |
 | gfg | 7 |
 | HackerRank | 5 |
 
@@ -37,7 +37,7 @@
 
 | Language | Problems |
 | --- | ---: |
-| Java | 38 |
+| Java | 39 |
 | Python | 4 |
 | C++ | 1 |
 
@@ -45,7 +45,7 @@
 
 | Pattern | Problems |
 | --- | ---: |
-| Hash Map | 9 |
+| Hash Map | 10 |
 | Binary Search | 6 |
 | Sorting | 5 |
 | DFS | 3 |
@@ -63,7 +63,7 @@
 
 | Topic | Problems |
 | --- | ---: |
-| Math | 13 |
+| Math | 14 |
 | Array | 8 |
 | String | 7 |
 | Linked List | 5 |
