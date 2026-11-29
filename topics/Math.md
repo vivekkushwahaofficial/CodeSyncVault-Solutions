@@ -1,6 +1,6 @@
 # Math
 
-> 16 problems classified under this topic.
+> 17 problems classified under this topic.
 
 [← Back to README](../README.md) · [All Problems](../docs/AllProblems.md)
 
@@ -24,6 +24,7 @@
 | Integer to Roman | Medium | Hash Table, Math, String, Hash Map | Java | LeetCode | [View Solution](../LeetCode/Java/medium/Integer-to-Roman/README.md) |
 | Count Digits in Number | Easy | Math | Java | GeeksforGeeks | [View Solution](../gfg/Java/Easy/Count-Digits-in-Number/README.md) |
 | Reverse Digits | Easy | Math | Java | GeeksforGeeks | [View Solution](../gfg/Java/Easy/Reverse-Digits/README.md) |
+| Palindrome Number | Easy | String, Math | Java | GeeksforGeeks | [View Solution](../gfg/Java/Easy/Palindrome-Number/README.md) |
 
 ---
 
