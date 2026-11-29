@@ -1,6 +1,6 @@
 # 🟢 Easy Problems
 
-**Total Problems Solved:** 34
+**Total Problems Solved:** 35
 
 [⬅ Back to Portfolio README](../README.md) | [📚 All Problems](AllProblems.md) | [📈 Statistics](../stats/progress.md)
 
@@ -10,6 +10,7 @@
 | --- | --- | --- | --- | --- | --- |
 | Anagram | Easy | Sorting, String, Hashing | Java | gfg | [View Solution](../gfg/Java/Easy/Anagram/README.md) |
 | Convert To Zig-Zag | Easy | — | Java | gfg | [View Solution](../gfg/Java/Easy/Convert-To-Zig-Zag/README.md) |
+| Count Digits in Number | Easy | Math | Java | gfg | [View Solution](../gfg/Java/Easy/Count-Digits-in-Number/README.md) |
 | Missing And Repeating | Easy | Array, Math | Java | gfg | [View Solution](../gfg/Java/Easy/Missing-And-Repeating/README.md) |
 | Stock Buy and Sell – Max one Transaction Allowed | Easy | — | Java | gfg | [View Solution](../gfg/Java/Easy/Stock-Buy-and-Sell-%E2%80%93-Max-one-Transaction-Allowed/README.md) |
 | Third Largest | Easy | — | Java | gfg | [View Solution](../gfg/Java/Easy/Third-Largest/README.md) |

@@ -994,6 +994,26 @@
         "spaceComplexity": "O(n)"
       },
       "solvedAt": "2026-11-01T20:25:32.281Z"
+    },
+    {
+      "path": "gfg/Java/Easy/Count-Digits-in-Number/Solution.java",
+      "metadata": {
+        "platform": "gfg",
+        "title": "Count Digits in Number",
+        "slug": "count-total-digits-in-a-number",
+        "difficulty": "Easy",
+        "language": "Java",
+        "url": "https://www.geeksforgeeks.org/problems/count-total-digits-in-a-number/1",
+        "solvedAt": "2026-11-29T14:43:48.712Z",
+        "patterns": [],
+        "topics": [
+          "Math"
+        ],
+        "tags": [
+          "Math"
+        ]
+      },
+      "solvedAt": "2026-11-29T14:43:48.712Z"
     }
   ]
 }
