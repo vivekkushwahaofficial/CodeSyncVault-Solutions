@@ -1014,6 +1014,26 @@
         ]
       },
       "solvedAt": "2026-11-29T14:43:48.712Z"
+    },
+    {
+      "path": "gfg/Java/Easy/Reverse-Digits/Solution.java",
+      "metadata": {
+        "platform": "gfg",
+        "title": "Reverse Digits",
+        "slug": "reverse-digit0316",
+        "difficulty": "Easy",
+        "language": "Java",
+        "url": "https://www.geeksforgeeks.org/problems/reverse-digit0316/1",
+        "solvedAt": "2026-11-29T15:38:13.886Z",
+        "patterns": [],
+        "topics": [
+          "Math"
+        ],
+        "tags": [
+          "Math"
+        ]
+      },
+      "solvedAt": "2026-11-29T15:38:13.886Z"
     }
   ]
 }
