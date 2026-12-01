@@ -1,6 +1,6 @@
 # Math
 
-> 17 problems classified under this topic.
+> 18 problems classified under this topic.
 
 [← Back to README](../README.md) · [All Problems](../docs/AllProblems.md)
 
@@ -25,6 +25,7 @@
 | Count Digits in Number | Easy | Math | Java | GeeksforGeeks | [View Solution](../gfg/Java/Easy/Count-Digits-in-Number/README.md) |
 | Reverse Digits | Easy | Math | Java | GeeksforGeeks | [View Solution](../gfg/Java/Easy/Reverse-Digits/README.md) |
 | Palindrome Number | Easy | String, Math | Java | GeeksforGeeks | [View Solution](../gfg/Java/Easy/Palindrome-Number/README.md) |
+| All Divisors of Number | Easy | Sorting, Math | Java | GeeksforGeeks | [View Solution](../gfg/Java/Easy/All-Divisors-of-Number/README.md) |
 
 ---
 

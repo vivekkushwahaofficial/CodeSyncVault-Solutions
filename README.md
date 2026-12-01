@@ -2,7 +2,7 @@
 
 > Automatically organized, analyzed, and updated by **CodeSyncVault**.
 
-[![Total Solved](https://img.shields.io/badge/Total%20Solved-47-6e40c9)](docs/AllProblems.md) [![Basic](https://img.shields.io/badge/Basic-1-4c9aff)](docs/Basic.md) [![Easy](https://img.shields.io/badge/Easy-37-2ea44f)](docs/Easy.md) [![Medium](https://img.shields.io/badge/Medium-9-f9a825)](docs/Medium.md) [![Hard](https://img.shields.io/badge/Hard-0-d73a49)](docs/Hard.md) [![Powered by CodeSyncVault](https://img.shields.io/badge/Powered%20by-CodeSyncVault-6e40c9)](https://github.com/vivekkushwahaofficial/CodeSyncVault)
+[![Total Solved](https://img.shields.io/badge/Total%20Solved-48-6e40c9)](docs/AllProblems.md) [![Basic](https://img.shields.io/badge/Basic-1-4c9aff)](docs/Basic.md) [![Easy](https://img.shields.io/badge/Easy-38-2ea44f)](docs/Easy.md) [![Medium](https://img.shields.io/badge/Medium-9-f9a825)](docs/Medium.md) [![Hard](https://img.shields.io/badge/Hard-0-d73a49)](docs/Hard.md) [![Powered by CodeSyncVault](https://img.shields.io/badge/Powered%20by-CodeSyncVault-6e40c9)](https://github.com/vivekkushwahaofficial/CodeSyncVault)
 
 ---
 
@@ -17,9 +17,9 @@
 
 | Metric | Count |
 | --- | ---: |
-| 🏆 Total Solved | 47 |
+| 🏆 Total Solved | 48 |
 | 🔵 Basic | 1 |
-| 🟢 Easy | 37 |
+| 🟢 Easy | 38 |
 | 🟠 Medium | 9 |
 | 🔴 Hard | 0 |
 
@@ -27,10 +27,10 @@
 
 | Difficulty | Progress | Solved |
 | --- | --- | ---: |
-| 🔵 Basic | ░░░░░░░░░░░░░░░░░░░░ 2% | 1/47 |
-| 🟢 Easy | ████████████████░░░░ 79% | 37/47 |
-| 🟠 Medium | ████░░░░░░░░░░░░░░░░ 19% | 9/47 |
-| 🔴 Hard | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/47 |
+| 🔵 Basic | ░░░░░░░░░░░░░░░░░░░░ 2% | 1/48 |
+| 🟢 Easy | ████████████████░░░░ 79% | 38/48 |
+| 🟠 Medium | ████░░░░░░░░░░░░░░░░ 19% | 9/48 |
+| 🔴 Hard | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/48 |
 
 ## 🔥 Coding Activity
 
@@ -42,7 +42,7 @@
 | --- | ---: |
 | [Hash Map](patterns/Hash%20Map.md) | 10 |
 | [Binary Search](patterns/Binary%20Search.md) | 6 |
-| [Sorting](patterns/Sorting.md) | 5 |
+| [Sorting](patterns/Sorting.md) | 6 |
 | [DFS](patterns/DFS.md) | 3 |
 | [Stack](patterns/Stack.md) | 3 |
 | [Greedy](patterns/Greedy.md) | 2 |
@@ -58,7 +58,7 @@
 
 | Topic | Problems |
 | --- | ---: |
-| [Math](topics/Math.md) | 17 |
+| [Math](topics/Math.md) | 18 |
 | [Array](topics/Array.md) | 8 |
 | [String](topics/String.md) | 8 |
 | [Linked List](topics/Linked%20List.md) | 5 |
@@ -69,7 +69,7 @@
 
 | Language | Problems |
 | --- | ---: |
-| Java | 42 |
+| Java | 43 |
 | Python | 4 |
 | C++ | 1 |
 
@@ -78,13 +78,14 @@
 | Platform | Problems |
 | --- | ---: |
 | LeetCode | 32 |
-| GeeksforGeeks | 10 |
+| GeeksforGeeks | 11 |
 | HackerRank | 5 |
 
 ## 🕒 Recently Solved
 
 | Problem | Difficulty | Language | Platform | Date |
 | --- | --- | --- | --- | --- |
+| [All Divisors of Number](gfg/Java/Easy/All-Divisors-of-Number/README.md) | Easy | Java | GeeksforGeeks | 2026-12-01 |
 | [Palindrome Number](gfg/Java/Easy/Palindrome-Number/README.md) | Easy | Java | GeeksforGeeks | 2026-11-29 |
 | [Reverse Digits](gfg/Java/Easy/Reverse-Digits/README.md) | Easy | Java | GeeksforGeeks | 2026-11-29 |
 | [Count Digits in Number](gfg/Java/Easy/Count-Digits-in-Number/README.md) | Easy | Java | GeeksforGeeks | 2026-11-29 |
@@ -94,7 +95,6 @@
 | [Reverse Linked List](LeetCode/Java/easy/Reverse-Linked-List/README.md) | Easy | Java | LeetCode | 2026-10-23 |
 | [Binary Tree Preorder Traversal](LeetCode/Java/easy/Binary-Tree-Preorder-Traversal/README.md) | Easy | Java | LeetCode | 2026-10-22 |
 | [Binary Tree Inorder Traversal](LeetCode/Java/easy/Binary-Tree-Inorder-Traversal/README.md) | Easy | Java | LeetCode | 2026-10-21 |
-| [Longest Palindrome](LeetCode/Java/easy/Longest-Palindrome/README.md) | Easy | Java | LeetCode | 2026-10-19 |
 
 ## 📚 Solution Documentation
 

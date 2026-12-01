@@ -1,6 +1,6 @@
 # 🟢 Easy Problems
 
-**Total Problems Solved:** 37
+**Total Problems Solved:** 38
 
 [⬅ Back to Portfolio README](../README.md) | [📚 All Problems](AllProblems.md) | [📈 Statistics](../stats/progress.md)
 
@@ -8,6 +8,7 @@
 
 | Problem | Difficulty | Primary Tags | Language | Platform | Solution |
 | --- | --- | --- | --- | --- | --- |
+| All Divisors of Number | Easy | Sorting, Math | Java | gfg | [View Solution](../gfg/Java/Easy/All-Divisors-of-Number/README.md) |
 | Anagram | Easy | Sorting, String, Hashing | Java | gfg | [View Solution](../gfg/Java/Easy/Anagram/README.md) |
 | Convert To Zig-Zag | Easy | — | Java | gfg | [View Solution](../gfg/Java/Easy/Convert-To-Zig-Zag/README.md) |
 | Count Digits in Number | Easy | Math | Java | gfg | [View Solution](../gfg/Java/Easy/Count-Digits-in-Number/README.md) |
