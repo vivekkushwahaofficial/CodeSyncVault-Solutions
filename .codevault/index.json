@@ -1079,6 +1079,26 @@
         ]
       },
       "solvedAt": "2026-12-01T09:43:23.880Z"
+    },
+    {
+      "path": "gfg/Java/Easy/Prime-Number/Solution.java",
+      "metadata": {
+        "platform": "gfg",
+        "title": "Prime Number",
+        "slug": "prime-number2314",
+        "difficulty": "Easy",
+        "language": "Java",
+        "url": "https://www.geeksforgeeks.org/problems/prime-number2314/1",
+        "solvedAt": "2026-12-01T10:08:21.552Z",
+        "patterns": [],
+        "topics": [
+          "Math"
+        ],
+        "tags": [
+          "Math"
+        ]
+      },
+      "solvedAt": "2026-12-01T10:08:21.552Z"
     }
   ]
 }

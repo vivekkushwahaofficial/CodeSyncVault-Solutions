@@ -1,6 +1,6 @@
 # 📚 All Coding Problems
 
-> **48** problems solved across all supported platforms.
+> **49** problems solved across all supported platforms.
 
 [⬅ Back to Portfolio README](../README.md)
 
@@ -18,6 +18,7 @@
 | Missing And Repeating | Easy | Array, Math | Java | gfg | [View Solution](../gfg/Java/Easy/Missing-And-Repeating/README.md) |
 | Next Greater Element | Medium | Monotonic Stack, Stack | Java | gfg | [View Solution](../gfg/Java/Medium/Next-Greater-Element/README.md) |
 | Palindrome Number | Easy | String, Math | Java | gfg | [View Solution](../gfg/Java/Easy/Palindrome-Number/README.md) |
+| Prime Number | Easy | Math | Java | gfg | [View Solution](../gfg/Java/Easy/Prime-Number/README.md) |
 | Reverse Digits | Easy | Math | Java | gfg | [View Solution](../gfg/Java/Easy/Reverse-Digits/README.md) |
 | Stock Buy and Sell – Max one Transaction Allowed | Easy | — | Java | gfg | [View Solution](../gfg/Java/Easy/Stock-Buy-and-Sell-%E2%80%93-Max-one-Transaction-Allowed/README.md) |
 | Third Largest | Easy | — | Java | gfg | [View Solution](../gfg/Java/Easy/Third-Largest/README.md) |
