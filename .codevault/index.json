@@ -1099,6 +1099,26 @@
         ]
       },
       "solvedAt": "2026-12-01T10:08:21.552Z"
+    },
+    {
+      "path": "gfg/Java/Basic/GCD-of-Two/Solution.java",
+      "metadata": {
+        "platform": "gfg",
+        "title": "GCD of Two",
+        "slug": "gcd-of-two-numbers3459",
+        "difficulty": "Basic",
+        "language": "Java",
+        "url": "https://www.geeksforgeeks.org/problems/gcd-of-two-numbers3459/1",
+        "solvedAt": "2026-12-01T10:35:06.864Z",
+        "patterns": [],
+        "topics": [
+          "Math"
+        ],
+        "tags": [
+          "Math"
+        ]
+      },
+      "solvedAt": "2026-12-01T10:35:06.864Z"
     }
   ]
 }

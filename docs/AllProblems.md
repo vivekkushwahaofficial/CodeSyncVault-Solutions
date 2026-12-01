@@ -1,6 +1,6 @@
 # 📚 All Coding Problems
 
-> **49** problems solved across all supported platforms.
+> **50** problems solved across all supported platforms.
 
 [⬅ Back to Portfolio README](../README.md)
 
@@ -15,6 +15,7 @@
 | Array Search | Basic | Array | Java | gfg | [View Solution](../gfg/Java/Basic/Array-Search/README.md) |
 | Convert To Zig-Zag | Easy | — | Java | gfg | [View Solution](../gfg/Java/Easy/Convert-To-Zig-Zag/README.md) |
 | Count Digits in Number | Easy | Math | Java | gfg | [View Solution](../gfg/Java/Easy/Count-Digits-in-Number/README.md) |
+| GCD of Two | Basic | Math | Java | gfg | [View Solution](../gfg/Java/Basic/GCD-of-Two/README.md) |
 | Missing And Repeating | Easy | Array, Math | Java | gfg | [View Solution](../gfg/Java/Easy/Missing-And-Repeating/README.md) |
 | Next Greater Element | Medium | Monotonic Stack, Stack | Java | gfg | [View Solution](../gfg/Java/Medium/Next-Greater-Element/README.md) |
 | Palindrome Number | Easy | String, Math | Java | gfg | [View Solution](../gfg/Java/Easy/Palindrome-Number/README.md) |

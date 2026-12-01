@@ -1,6 +1,6 @@
 # Math
 
-> 19 problems classified under this topic.
+> 20 problems classified under this topic.
 
 [← Back to README](../README.md) · [All Problems](../docs/AllProblems.md)
 
@@ -27,6 +27,7 @@
 | Palindrome Number | Easy | String, Math | Java | GeeksforGeeks | [View Solution](../gfg/Java/Easy/Palindrome-Number/README.md) |
 | All Divisors of Number | Easy | Sorting, Math | Java | GeeksforGeeks | [View Solution](../gfg/Java/Easy/All-Divisors-of-Number/README.md) |
 | Prime Number | Easy | Math | Java | GeeksforGeeks | [View Solution](../gfg/Java/Easy/Prime-Number/README.md) |
+| GCD of Two | Basic | Math | Java | GeeksforGeeks | [View Solution](../gfg/Java/Basic/GCD-of-Two/README.md) |
 
 ---
 
