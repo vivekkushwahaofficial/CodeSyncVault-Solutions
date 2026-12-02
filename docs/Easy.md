@@ -1,6 +1,6 @@
 # 🟢 Easy Problems
 
-**Total Problems Solved:** 40
+**Total Problems Solved:** 41
 
 [⬅ Back to Portfolio README](../README.md) | [📚 All Problems](AllProblems.md) | [📈 Statistics](../stats/progress.md)
 
@@ -16,6 +16,7 @@
 | Palindrome Number | Easy | String, Math | Java | gfg | [View Solution](../gfg/Java/Easy/Palindrome-Number/README.md) |
 | Prime Number | Easy | Math | Java | gfg | [View Solution](../gfg/Java/Easy/Prime-Number/README.md) |
 | Recursively Sum n Numbers | Easy | Math | Java | gfg | [View Solution](../gfg/Java/Easy/Recursively-Sum-n-Numbers/README.md) |
+| Reverse Array | Easy | Array, Math | Java | gfg | [View Solution](../gfg/Java/Easy/Reverse-Array/README.md) |
 | Reverse Digits | Easy | Math | Java | gfg | [View Solution](../gfg/Java/Easy/Reverse-Digits/README.md) |
 | Stock Buy and Sell – Max one Transaction Allowed | Easy | — | Java | gfg | [View Solution](../gfg/Java/Easy/Stock-Buy-and-Sell-%E2%80%93-Max-one-Transaction-Allowed/README.md) |
 | Third Largest | Easy | — | Java | gfg | [View Solution](../gfg/Java/Easy/Third-Largest/README.md) |

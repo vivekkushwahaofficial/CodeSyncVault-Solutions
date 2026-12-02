@@ -1,6 +1,6 @@
 # 📚 All Coding Problems
 
-> **52** problems solved across all supported platforms.
+> **53** problems solved across all supported platforms.
 
 [⬅ Back to Portfolio README](../README.md)
 
@@ -22,6 +22,7 @@
 | Prime Number | Easy | Math | Java | gfg | [View Solution](../gfg/Java/Easy/Prime-Number/README.md) |
 | Print GFG n times | Basic | String, Math | Java | gfg | [View Solution](../gfg/Java/Basic/Print-GFG-n-times/README.md) |
 | Recursively Sum n Numbers | Easy | Math | Java | gfg | [View Solution](../gfg/Java/Easy/Recursively-Sum-n-Numbers/README.md) |
+| Reverse Array | Easy | Array, Math | Java | gfg | [View Solution](../gfg/Java/Easy/Reverse-Array/README.md) |
 | Reverse Digits | Easy | Math | Java | gfg | [View Solution](../gfg/Java/Easy/Reverse-Digits/README.md) |
 | Stock Buy and Sell – Max one Transaction Allowed | Easy | — | Java | gfg | [View Solution](../gfg/Java/Easy/Stock-Buy-and-Sell-%E2%80%93-Max-one-Transaction-Allowed/README.md) |
 | Third Largest | Easy | — | Java | gfg | [View Solution](../gfg/Java/Easy/Third-Largest/README.md) |

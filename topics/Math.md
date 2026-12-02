@@ -1,6 +1,6 @@
 # Math
 
-> 22 problems classified under this topic.
+> 23 problems classified under this topic.
 
 [← Back to README](../README.md) · [All Problems](../docs/AllProblems.md)
 
@@ -30,6 +30,7 @@
 | GCD of Two | Basic | Math | Java | GeeksforGeeks | [View Solution](../gfg/Java/Basic/GCD-of-Two/README.md) |
 | Print GFG n times | Basic | String, Math | Java | GeeksforGeeks | [View Solution](../gfg/Java/Basic/Print-GFG-n-times/README.md) |
 | Recursively Sum n Numbers | Easy | Math | Java | GeeksforGeeks | [View Solution](../gfg/Java/Easy/Recursively-Sum-n-Numbers/README.md) |
+| Reverse Array | Easy | Array, Math | Java | GeeksforGeeks | [View Solution](../gfg/Java/Easy/Reverse-Array/README.md) |
 
 ---
 

@@ -1161,6 +1161,28 @@
         ]
       },
       "solvedAt": "2026-12-02T11:56:08.219Z"
+    },
+    {
+      "path": "gfg/Java/Easy/Reverse-Array/Solution.java",
+      "metadata": {
+        "platform": "gfg",
+        "title": "Reverse Array",
+        "slug": "reverse-an-array",
+        "difficulty": "Easy",
+        "language": "Java",
+        "url": "https://www.geeksforgeeks.org/problems/reverse-an-array/1",
+        "solvedAt": "2026-12-02T18:08:29.352Z",
+        "patterns": [],
+        "topics": [
+          "Array",
+          "Math"
+        ],
+        "tags": [
+          "Array",
+          "Math"
+        ]
+      },
+      "solvedAt": "2026-12-02T18:08:29.352Z"
     }
   ]
 }
