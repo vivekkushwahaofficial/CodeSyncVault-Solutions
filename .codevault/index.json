@@ -1141,6 +1141,26 @@
         ]
       },
       "solvedAt": "2026-12-02T04:56:41.658Z"
+    },
+    {
+      "path": "gfg/Java/Easy/Recursively-Sum-n-Numbers/Solution.java",
+      "metadata": {
+        "platform": "gfg",
+        "title": "Recursively Sum n Numbers",
+        "slug": "recursively-sum-n-numbers",
+        "difficulty": "Easy",
+        "language": "Java",
+        "url": "https://www.geeksforgeeks.org/problems/recursively-sum-n-numbers/1",
+        "solvedAt": "2026-12-02T11:56:08.219Z",
+        "patterns": [],
+        "topics": [
+          "Math"
+        ],
+        "tags": [
+          "Math"
+        ]
+      },
+      "solvedAt": "2026-12-02T11:56:08.219Z"
     }
   ]
 }
