@@ -1119,6 +1119,28 @@
         ]
       },
       "solvedAt": "2026-12-01T10:35:06.864Z"
+    },
+    {
+      "path": "gfg/Java/Basic/Print-GFG-n-times/Solution.java",
+      "metadata": {
+        "platform": "gfg",
+        "title": "Print GFG n times",
+        "slug": "print-gfg-n-times",
+        "difficulty": "Basic",
+        "language": "Java",
+        "url": "https://www.geeksforgeeks.org/problems/print-gfg-n-times/1",
+        "solvedAt": "2026-12-02T04:56:41.658Z",
+        "patterns": [],
+        "topics": [
+          "String",
+          "Math"
+        ],
+        "tags": [
+          "String",
+          "Math"
+        ]
+      },
+      "solvedAt": "2026-12-02T04:56:41.658Z"
     }
   ]
 }

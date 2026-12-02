@@ -1,6 +1,6 @@
 # String
 
-> 8 problems classified under this topic.
+> 9 problems classified under this topic.
 
 [← Back to README](../README.md) · [All Problems](../docs/AllProblems.md)
 
@@ -16,6 +16,7 @@
 | Maximum Number of Balloons | Easy | Hash Table, String, Counting, Hash Map, Greedy, Math | Java | LeetCode | [View Solution](../LeetCode/Java/easy/Maximum-Number-of-Balloons/README.md) |
 | Longest Palindrome | Easy | Hash Table, String, Greedy, Hash Map | Java | LeetCode | [View Solution](../LeetCode/Java/easy/Longest-Palindrome/README.md) |
 | Palindrome Number | Easy | String, Math | Java | GeeksforGeeks | [View Solution](../gfg/Java/Easy/Palindrome-Number/README.md) |
+| Print GFG n times | Basic | String, Math | Java | GeeksforGeeks | [View Solution](../gfg/Java/Basic/Print-GFG-n-times/README.md) |
 
 ---
 

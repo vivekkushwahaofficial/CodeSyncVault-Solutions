@@ -2,7 +2,7 @@
 
 > Automatically organized, analyzed, and updated by **CodeSyncVault**.
 
-[![Total Solved](https://img.shields.io/badge/Total%20Solved-50-6e40c9)](docs/AllProblems.md) [![Basic](https://img.shields.io/badge/Basic-2-4c9aff)](docs/Basic.md) [![Easy](https://img.shields.io/badge/Easy-39-2ea44f)](docs/Easy.md) [![Medium](https://img.shields.io/badge/Medium-9-f9a825)](docs/Medium.md) [![Hard](https://img.shields.io/badge/Hard-0-d73a49)](docs/Hard.md) [![Powered by CodeSyncVault](https://img.shields.io/badge/Powered%20by-CodeSyncVault-6e40c9)](https://github.com/vivekkushwahaofficial/CodeSyncVault)
+[![Total Solved](https://img.shields.io/badge/Total%20Solved-51-6e40c9)](docs/AllProblems.md) [![Basic](https://img.shields.io/badge/Basic-3-4c9aff)](docs/Basic.md) [![Easy](https://img.shields.io/badge/Easy-39-2ea44f)](docs/Easy.md) [![Medium](https://img.shields.io/badge/Medium-9-f9a825)](docs/Medium.md) [![Hard](https://img.shields.io/badge/Hard-0-d73a49)](docs/Hard.md) [![Powered by CodeSyncVault](https://img.shields.io/badge/Powered%20by-CodeSyncVault-6e40c9)](https://github.com/vivekkushwahaofficial/CodeSyncVault)
 
 ---
 
@@ -17,8 +17,8 @@
 
 | Metric | Count |
 | --- | ---: |
-| 🏆 Total Solved | 50 |
-| 🔵 Basic | 2 |
+| 🏆 Total Solved | 51 |
+| 🔵 Basic | 3 |
 | 🟢 Easy | 39 |
 | 🟠 Medium | 9 |
 | 🔴 Hard | 0 |
@@ -27,10 +27,10 @@
 
 | Difficulty | Progress | Solved |
 | --- | --- | ---: |
-| 🔵 Basic | █░░░░░░░░░░░░░░░░░░░ 4% | 2/50 |
-| 🟢 Easy | ████████████████░░░░ 78% | 39/50 |
-| 🟠 Medium | ████░░░░░░░░░░░░░░░░ 18% | 9/50 |
-| 🔴 Hard | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/50 |
+| 🔵 Basic | █░░░░░░░░░░░░░░░░░░░ 6% | 3/51 |
+| 🟢 Easy | ███████████████░░░░░ 76% | 39/51 |
+| 🟠 Medium | ████░░░░░░░░░░░░░░░░ 18% | 9/51 |
+| 🔴 Hard | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/51 |
 
 ## 🔥 Coding Activity
 
@@ -58,9 +58,9 @@
 
 | Topic | Problems |
 | --- | ---: |
-| [Math](topics/Math.md) | 20 |
+| [Math](topics/Math.md) | 21 |
+| [String](topics/String.md) | 9 |
 | [Array](topics/Array.md) | 8 |
-| [String](topics/String.md) | 8 |
 | [Linked List](topics/Linked%20List.md) | 5 |
 | [Tree](topics/Tree.md) | 3 |
 | [Hashing](topics/Hashing.md) | 1 |
@@ -69,7 +69,7 @@
 
 | Language | Problems |
 | --- | ---: |
-| Java | 45 |
+| Java | 46 |
 | Python | 4 |
 | C++ | 1 |
 
@@ -78,13 +78,14 @@
 | Platform | Problems |
 | --- | ---: |
 | LeetCode | 32 |
-| GeeksforGeeks | 13 |
+| GeeksforGeeks | 14 |
 | HackerRank | 5 |
 
 ## 🕒 Recently Solved
 
 | Problem | Difficulty | Language | Platform | Date |
 | --- | --- | --- | --- | --- |
+| [Print GFG n times](gfg/Java/Basic/Print-GFG-n-times/README.md) | Basic | Java | GeeksforGeeks | 2026-12-02 |
 | [GCD of Two](gfg/Java/Basic/GCD-of-Two/README.md) | Basic | Java | GeeksforGeeks | 2026-12-01 |
 | [Prime Number](gfg/Java/Easy/Prime-Number/README.md) | Easy | Java | GeeksforGeeks | 2026-12-01 |
 | [All Divisors of Number](gfg/Java/Easy/All-Divisors-of-Number/README.md) | Easy | Java | GeeksforGeeks | 2026-12-01 |
@@ -94,7 +95,6 @@
 | [Integer to Roman](LeetCode/Java/medium/Integer-to-Roman/README.md) | Medium | Java | LeetCode | 2026-11-01 |
 | [Maximum Depth of Binary Tree](LeetCode/Java/easy/Maximum-Depth-of-Binary-Tree/README.md) | Easy | Java | LeetCode | 2026-10-28 |
 | [Swap Nodes in Pairs](LeetCode/Java/medium/Swap-Nodes-in-Pairs/README.md) | Medium | Java | LeetCode | 2026-10-23 |
-| [Reverse Linked List](LeetCode/Java/easy/Reverse-Linked-List/README.md) | Easy | Java | LeetCode | 2026-10-23 |
 
 ## 📚 Solution Documentation
 

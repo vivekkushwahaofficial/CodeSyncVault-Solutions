@@ -10,9 +10,9 @@
 
 | Metric | Count | Percentage |
 | --- | ---: | ---: |
-| 🏆 Total Solved | 50 | 100% |
-| 🔵 Basic | 2 | 4% |
-| 🟢 Easy | 39 | 78% |
+| 🏆 Total Solved | 51 | 100% |
+| 🔵 Basic | 3 | 6% |
+| 🟢 Easy | 39 | 76% |
 | 🟠 Medium | 9 | 18% |
 | 🔴 Hard | 0 | 0% |
 
@@ -20,24 +20,24 @@
 
 | Difficulty | Progress | Solved |
 | --- | --- | ---: |
-| 🔵 Basic | █░░░░░░░░░░░░░░░░░░░ 4% | 2/50 |
-| 🟢 Easy | ████████████████░░░░ 78% | 39/50 |
-| 🟠 Medium | ████░░░░░░░░░░░░░░░░ 18% | 9/50 |
-| 🔴 Hard | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/50 |
+| 🔵 Basic | █░░░░░░░░░░░░░░░░░░░ 6% | 3/51 |
+| 🟢 Easy | ███████████████░░░░░ 76% | 39/51 |
+| 🟠 Medium | ████░░░░░░░░░░░░░░░░ 18% | 9/51 |
+| 🔴 Hard | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/51 |
 
 ## 🌐 Platform Distribution
 
 | Platform | Problems |
 | --- | ---: |
 | LeetCode | 32 |
-| gfg | 13 |
+| gfg | 14 |
 | HackerRank | 5 |
 
 ## 💻 Language Distribution
 
 | Language | Problems |
 | --- | ---: |
-| Java | 45 |
+| Java | 46 |
 | Python | 4 |
 | C++ | 1 |
 
@@ -63,9 +63,9 @@
 
 | Topic | Problems |
 | --- | ---: |
-| Math | 20 |
+| Math | 21 |
+| String | 9 |
 | Array | 8 |
-| String | 8 |
 | Linked List | 5 |
 | Tree | 3 |
 | Hashing | 1 |
