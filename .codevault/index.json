@@ -1183,6 +1183,31 @@
         ]
       },
       "solvedAt": "2026-12-02T18:08:29.352Z"
+    },
+    {
+      "path": "LeetCode/Java/easy/Fibonacci-Number/Solution.java",
+      "metadata": {
+        "platform": "LeetCode",
+        "title": "Fibonacci Number",
+        "slug": "fibonacci-number",
+        "difficulty": "easy",
+        "language": "Java",
+        "url": "https://leetcode.com/problems/fibonacci-number/submissions/2208801969/",
+        "tags": [
+          "Math",
+          "Dynamic Programming",
+          "Recursion",
+          "Memoization"
+        ],
+        "solvedAt": "2026-12-03T17:12:29.067Z",
+        "patterns": [
+          "Dynamic Programming"
+        ],
+        "topics": [
+          "Math"
+        ]
+      },
+      "solvedAt": "2026-12-03T17:12:29.067Z"
     }
   ]
 }

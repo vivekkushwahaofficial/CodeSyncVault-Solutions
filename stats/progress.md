@@ -10,9 +10,9 @@
 
 | Metric | Count | Percentage |
 | --- | ---: | ---: |
-| 🏆 Total Solved | 53 | 100% |
+| 🏆 Total Solved | 54 | 100% |
 | 🔵 Basic | 3 | 6% |
-| 🟢 Easy | 41 | 77% |
+| 🟢 Easy | 42 | 78% |
 | 🟠 Medium | 9 | 17% |
 | 🔴 Hard | 0 | 0% |
 
@@ -20,16 +20,16 @@
 
 | Difficulty | Progress | Solved |
 | --- | --- | ---: |
-| 🔵 Basic | █░░░░░░░░░░░░░░░░░░░ 6% | 3/53 |
-| 🟢 Easy | ███████████████░░░░░ 77% | 41/53 |
-| 🟠 Medium | ███░░░░░░░░░░░░░░░░░ 17% | 9/53 |
-| 🔴 Hard | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/53 |
+| 🔵 Basic | █░░░░░░░░░░░░░░░░░░░ 6% | 3/54 |
+| 🟢 Easy | ████████████████░░░░ 78% | 42/54 |
+| 🟠 Medium | ███░░░░░░░░░░░░░░░░░ 17% | 9/54 |
+| 🔴 Hard | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/54 |
 
 ## 🌐 Platform Distribution
 
 | Platform | Problems |
 | --- | ---: |
-| LeetCode | 32 |
+| LeetCode | 33 |
 | gfg | 16 |
 | HackerRank | 5 |
 
@@ -37,7 +37,7 @@
 
 | Language | Problems |
 | --- | ---: |
-| Java | 48 |
+| Java | 49 |
 | Python | 4 |
 | C++ | 1 |
 
@@ -50,9 +50,9 @@
 | Sorting | 6 |
 | DFS | 3 |
 | Stack | 3 |
+| Dynamic Programming | 2 |
 | Greedy | 2 |
 | BFS | 1 |
-| Dynamic Programming | 1 |
 | Heap | 1 |
 | Monotonic Stack | 1 |
 | Sliding Window | 1 |
@@ -63,7 +63,7 @@
 
 | Topic | Problems |
 | --- | ---: |
-| Math | 23 |
+| Math | 24 |
 | Array | 9 |
 | String | 9 |
 | Linked List | 5 |

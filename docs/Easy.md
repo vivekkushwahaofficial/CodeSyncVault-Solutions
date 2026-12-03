@@ -1,6 +1,6 @@
 # 🟢 Easy Problems
 
-**Total Problems Solved:** 41
+**Total Problems Solved:** 42
 
 [⬅ Back to Portfolio README](../README.md) | [📚 All Problems](AllProblems.md) | [📈 Statistics](../stats/progress.md)
 
@@ -31,6 +31,7 @@
 | Binary Tree Preorder Traversal | Easy | Stack, Tree, Depth-First Search, Binary Tree, DFS, Linked List, Math | Java | LeetCode | [View Solution](../LeetCode/Java/easy/Binary-Tree-Preorder-Traversal/README.md) |
 | Contains Duplicate | Easy | Hash Map | Java | LeetCode | [View Solution](../LeetCode/Java/easy/Contains-Duplicate/README.md) |
 | Contains Duplicate II | Easy | Hash Map | Java | LeetCode | [View Solution](../LeetCode/Java/easy/Contains-Duplicate-II/README.md) |
+| Fibonacci Number | Easy | Math, Dynamic Programming, Recursion, Memoization | Java | LeetCode | [View Solution](../LeetCode/Java/easy/Fibonacci-Number/README.md) |
 | Find Smallest Letter Greater Than Target | Easy | Binary Search | Java | LeetCode | [View Solution](../LeetCode/Java/easy/Find-Smallest-Letter-Greater-Than-Target/README.md) |
 | First Unique Character in a String | Easy | Hash Table, String, Queue, Counting, Hash Map | Java | LeetCode | [View Solution](../LeetCode/Java/easy/First-Unique-Character-in-a-String/README.md) |
 | Fizz Buzz | Easy | Math, String, Simulation, Array | Java | LeetCode | [View Solution](../LeetCode/Java/easy/Fizz-Buzz/README.md) |
