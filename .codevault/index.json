@@ -1192,14 +1192,14 @@
         "slug": "fibonacci-number",
         "difficulty": "easy",
         "language": "Java",
-        "url": "https://leetcode.com/problems/fibonacci-number/submissions/2208801969/",
+        "url": "https://leetcode.com/problems/fibonacci-number/submissions/2208803283/",
         "tags": [
           "Math",
           "Dynamic Programming",
           "Recursion",
           "Memoization"
         ],
-        "solvedAt": "2026-12-03T17:12:29.067Z",
+        "solvedAt": "2026-12-03T17:14:14.795Z",
         "patterns": [
           "Dynamic Programming"
         ],
@@ -1207,7 +1207,7 @@
           "Math"
         ]
       },
-      "solvedAt": "2026-12-03T17:12:29.067Z"
+      "solvedAt": "2026-12-03T17:14:14.795Z"
     }
   ]
 }
