@@ -1,6 +1,6 @@
 # Array
 
-> 9 problems classified under this topic.
+> 10 problems classified under this topic.
 
 [← Back to README](../README.md) · [All Problems](../docs/AllProblems.md)
 
@@ -17,6 +17,7 @@
 | Fizz Buzz | Easy | Math, String, Simulation, Array | Java | LeetCode | [View Solution](../LeetCode/Java/easy/Fizz-Buzz/README.md) |
 | Longest Common Prefix | Easy | Array, String, Trie | Java | LeetCode | [View Solution](../LeetCode/Java/easy/Longest-Common-Prefix/README.md) |
 | Reverse Array | Easy | Array, Math | Java | GeeksforGeeks | [View Solution](../gfg/Java/Easy/Reverse-Array/README.md) |
+| Bubble Sort | Easy | Array, Sorting | Java | GeeksforGeeks | [View Solution](../gfg/Java/Easy/Bubble-Sort/README.md) |
 
 ---
 

@@ -1208,6 +1208,27 @@
         ]
       },
       "solvedAt": "2026-12-03T17:14:14.795Z"
+    },
+    {
+      "path": "gfg/Java/Easy/Bubble-Sort/Solution.java",
+      "metadata": {
+        "platform": "gfg",
+        "title": "Bubble Sort",
+        "slug": "bubble-sort",
+        "difficulty": "Easy",
+        "language": "Java",
+        "url": "https://www.geeksforgeeks.org/problems/bubble-sort/1",
+        "solvedAt": "2026-12-05T16:30:13.900Z",
+        "patterns": [],
+        "topics": [
+          "Array"
+        ],
+        "tags": [
+          "Array",
+          "Sorting"
+        ]
+      },
+      "solvedAt": "2026-12-05T16:30:13.900Z"
     }
   ]
 }

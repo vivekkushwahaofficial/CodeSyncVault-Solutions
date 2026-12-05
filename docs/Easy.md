@@ -1,6 +1,6 @@
 # 🟢 Easy Problems
 
-**Total Problems Solved:** 42
+**Total Problems Solved:** 43
 
 [⬅ Back to Portfolio README](../README.md) | [📚 All Problems](AllProblems.md) | [📈 Statistics](../stats/progress.md)
 
@@ -10,6 +10,7 @@
 | --- | --- | --- | --- | --- | --- |
 | All Divisors of Number | Easy | Sorting, Math | Java | gfg | [View Solution](../gfg/Java/Easy/All-Divisors-of-Number/README.md) |
 | Anagram | Easy | Sorting, String, Hashing | Java | gfg | [View Solution](../gfg/Java/Easy/Anagram/README.md) |
+| Bubble Sort | Easy | Array, Sorting | Java | gfg | [View Solution](../gfg/Java/Easy/Bubble-Sort/README.md) |
 | Convert To Zig-Zag | Easy | — | Java | gfg | [View Solution](../gfg/Java/Easy/Convert-To-Zig-Zag/README.md) |
 | Count Digits in Number | Easy | Math | Java | gfg | [View Solution](../gfg/Java/Easy/Count-Digits-in-Number/README.md) |
 | Missing And Repeating | Easy | Array, Math | Java | gfg | [View Solution](../gfg/Java/Easy/Missing-And-Repeating/README.md) |
